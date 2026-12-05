@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="Irfan Ahmed Malik — Founder | Lead Systems for Premium Brands" width="100%" />
+  <img src="./banner.svg" alt="Irfan Ahmed Malik — Founder &amp; Social Media Manager | Lead Systems for Premium Brands" width="100%" />
 </div>
 
 <p align="center">
@@ -14,21 +14,22 @@
 
 ---
 
-### Founder | Lead Systems for Premium Brands
+### Founder & Social Media Manager | Lead Systems for Premium Brands
 
-I architect and ship **end-to-end lead generation & conversion systems** for high-ticket businesses across **Real Estate**, **Clinics**, and **Luxury Brands**.
+I architect and manage **end-to-end lead generation, social media, and conversion systems** for high-ticket brands across **Real Estate**, **Clinics**, and **Luxury**.
 
-Instead of isolated websites or disconnected tools, I build complete revenue pipelines that attract high-intent traffic, capture inquiries instantly, qualify prospects via AI & WhatsApp, and route them straight into your CRM.
+Instead of isolated websites or disconnected tools, I build complete growth pipelines—from organic content and social media management to high-converting websites, technical SEO, AI chatbots, WhatsApp bots, and CRM automation.
 
 ---
 
-### What I Engineer
+### What I Build & Manage
 
 | Pillar | Deliverables & Outcomes |
 | :--- | :--- |
-| **Conversion Websites & SEO** | High-speed, premium brand websites, landing funnels, and technical SEO built to rank and convert |
+| **Conversion Websites & SEO** | High-speed, premium brand websites, landing funnels, and technical SEO engineered to rank and convert |
+| **Social Media Management** | Strategic content systems, brand positioning, developer/founder social growth, and automated publishing pipelines |
 | **AI Chatbots & WhatsApp Bots** | 24/7 intelligent assistants for instant lead qualification, appointment booking, and automated follow-ups |
-| **CRM & Growth Automation** | End-to-end CRM integration, automated outreach, and developer/brand social media content systems |
+| **CRM & Growth Automation** | End-to-end CRM integration, lead routing, automated outreach, and conversion tracking |
 
 ---
 
@@ -45,6 +46,7 @@ Instead of isolated websites or disconnected tools, I build complete revenue pip
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/AI_Chatbots_%26_LLMs-6366F1?style=flat-square&logo=openai&logoColor=white" alt="AI Chatbots and LLMs" />
   <img src="https://img.shields.io/badge/WhatsApp_Bots-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp Bots" />
+  <img src="https://img.shields.io/badge/Social_Media_Systems-E1306C?style=flat-square&logo=instagram&logoColor=white" alt="Social Media Systems" />
   <img src="https://img.shields.io/badge/CRM_%26_Funnels-F59E0B?style=flat-square&logo=hubspot&logoColor=white" alt="CRM and Funnels" />
   <img src="https://img.shields.io/badge/Technical_SEO-0EA5E9?style=flat-square&logo=googleanalytics&logoColor=white" alt="Technical SEO" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
@@ -54,5 +56,5 @@ Instead of isolated websites or disconnected tools, I build complete revenue pip
 ---
 
 <div align="center">
-  <sub>Building scalable lead engines for Real Estate, Clinics, and Luxury brands.</sub>
+  <sub>Building scalable lead engines and social media growth systems for Real Estate, Clinics, and Luxury brands.</sub>
 </div>
