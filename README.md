@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./avatar.png" alt="Irfan Ahmed Malik" width="136" />
+</p>
+
 <div align="center">
   <img src="./banner.svg" alt="Irfan Ahmed Malik — Founder &amp; Social Media Manager | Lead Systems for Premium Brands" width="100%" />
 </div>
