@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="./banner.svg" alt="Irfan Ahmed Malik — Founder &amp; Social Media Manager | Lead Systems for Premium Brands" width="100%" />
+  <img src="./banner.svg" alt="Irfan Ahmed Malik — Founder, Team Leader &amp; Social Media Manager | Lead Systems for Premium Brands" width="100%" />
 </div>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 ---
 
-### Founder & Social Media Manager | Lead Systems for Premium Brands
+### Founder, Team Leader & Social Media Manager | Lead Systems for Premium Brands
 
 I architect and manage **end-to-end lead generation, social media, and conversion systems** for high-ticket brands across **Real Estate**, **Clinics**, and **Luxury**.
 
